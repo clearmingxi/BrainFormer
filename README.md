@@ -131,26 +131,8 @@ temporal_feat = self.temporal_layers(patch_embeds)
 # Frequency stream: Spectral pattern attention
 frequency_feat = self.frequency_attention(patch_embeds)
 
-# Adaptive fusion
-final_features = self.feature_fusion([temporal_feat, frequency_feat])
-```
 
-### 2. True Frequency Processing
-```python
-# FFT-based frequency domain transformation
-for c in range(n_channels):
-    fft_result = torch.fft.rfft(eeg_data[:, c, :], n=n_fft)
-    magnitude = torch.abs(fft_result)
-    frequency_features.append(magnitude)
-```
 
-### 3. Cross-Subject Regularization
-```python
-# Universal embedding regularization
-universal_embedding = subject_embedding.weight[-1]
-train_embeddings = subject_embedding.weight[:-1]
-reg_loss = F.mse_loss(universal_embedding, train_embeddings.mean(dim=0))
-```
 
 ## 📊 Evaluation Metrics
 
@@ -167,41 +149,5 @@ reg_loss = F.mse_loss(universal_embedding, train_embeddings.mean(dim=0))
 - **Medical Diagnosis**: EEG-based cognitive assessment
 - **Accessibility Technology**: Thought-controlled interfaces
 
-## 📚 Citation
-
-If you use this code in your research, please cite:
-
-```bibtex
-@misc{brainformer-eeg-2024,
-  title={BrainFormer-EEG: Advanced Neural Architectures for EEG-based Visual Decoding},
-  author={Your Name},
-  year={2024},
-  howpublished={\url{https://github.com/yourusername/BrainFormer-EEG}}
-}
-```
-
-## 🤝 Contributing
-
-We welcome contributions! Please see our contributing guidelines for details.
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-## 📝 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 🙏 Acknowledgments
-
-- Thanks to the EEG research community for open datasets
-- Built upon PyTorch and Transformers ecosystem
-- Inspired by recent advances in multimodal learning
-
-
-
-⭐ **Star this repository if you find it helpful!** ⭐
 
 找到具有 1 个许可证类型的类似代码
