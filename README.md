@@ -25,13 +25,6 @@ BrainFormer-EEG is a comprehensive framework for EEG-based visual image decoding
 - **Multi-Way Classification**: Support for 2-way, 4-way, 10-way, 50-way, 100-way, and 200-way retrieval tasks
 - **Attention Visualization**: In-depth analysis of attention patterns and concentration metrics
 
-## 📊 Architecture Comparison
-
-| Model | Architecture | Key Innovation | Best Use Case |
-|-------|-------------|----------------|---------------|
-| **EfficientEEGEncoder** | Multi-stream Transformer | Dual temporal/frequency processing + adaptive fusion | Within-subject high accuracy |
-| **ATMS** | iTransformer + Subject Embedding | Cross-subject attention mechanism | Cross-subject generalization |
-| **NICE** | CNN + Residual Projection | Simple yet effective baseline | Computational efficiency |
 
 ## 🛠️ Installation
 
