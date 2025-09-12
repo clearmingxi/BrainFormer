@@ -12,8 +12,7 @@ BrainFormer-EEG is a comprehensive framework for EEG-based visual image decoding
 
 ### Multi-Architecture Support
 - **EfficientEEGEncoder**: Advanced multi-stream architecture with temporal and frequency processing
-- **ATMS (Attention-based Multi-Subject)**: iTransformer-based encoder with subject-aware attention
-- **NICE Adapter**: Faithful reproduction of the NICE baseline model
+
 
 ### Advanced Frequency Processing
 - **Pseudo-Frequency Stream**: Learnable frequency position encoding on spatial-temporal patches
