@@ -1,0 +1,6 @@
+{
+    "data_path": "/home/u202432805039/Database/BCI/EEG_Image_decode/Preprocessed_data_250Hz",
+    "img_directory_training": "/home/u202432805039/Database/BCI/EEG_Image_decode/training_images",
+    "img_directory_test": "/home/u202432805039/Database/BCI/EEG_Image_decode/test_images",
+    "features_path":"/home/u202432805039/Database/BCI/CLIP-ViT-H-14-laion2B-s32B-b79K"
+}
