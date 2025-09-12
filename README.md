@@ -1,4 +1,4 @@
-# BrainFormer-EEG: Advanced Neural Architectures for EEG-based Visual Decoding
+# Frequency-Aware Transformer for EEG Visual Decoding and Neural Pathway Analysis
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/release/python-380/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white)](https://pytorch.org/)
