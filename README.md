@@ -200,13 +200,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - Built upon PyTorch and Transformers ecosystem
 - Inspired by recent advances in multimodal learning
 
-## 📞 Contact
 
-- **Issues**: Please use GitHub Issues for bug reports and feature requests
-- **Email**: [your.email@example.com](mailto:your.email@example.com)
-- **Twitter**: [@yourusername](https://twitter.com/yourusername)
-
----
 
 ⭐ **Star this repository if you find it helpful!** ⭐
 
