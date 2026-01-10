@@ -42,5 +42,3 @@ pip install torch torchvision torchaudio
 pip install einops scipy scikit-learn matplotlib seaborn
 pip install wandb open-clip-torch braindecode
 ```
-
-找到具有 1 个许可证类型的类似代码
