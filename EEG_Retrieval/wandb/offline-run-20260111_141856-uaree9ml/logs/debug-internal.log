@@ -1,0 +1,15 @@
+{"time":"2026-01-11T14:18:56.771678085+08:00","level":"INFO","msg":"stream: starting","core version":"0.20.1","symlink path":"/home/u202432805039/BrainFormer-main/EEG_Retrieval/wandb/offline-run-20260111_141856-uaree9ml/logs/debug-core.log"}
+{"time":"2026-01-11T14:18:57.093693994+08:00","level":"WARN","msg":"GraphQL client is nil, skipping feature loading"}
+{"time":"2026-01-11T14:18:57.094564518+08:00","level":"INFO","msg":"stream: created new stream","id":"uaree9ml"}
+{"time":"2026-01-11T14:18:57.094615125+08:00","level":"INFO","msg":"stream: started","id":"uaree9ml"}
+{"time":"2026-01-11T14:18:57.09468291+08:00","level":"INFO","msg":"writer: Do: started","stream_id":"uaree9ml"}
+{"time":"2026-01-11T14:18:57.094702061+08:00","level":"INFO","msg":"sender: started","stream_id":"uaree9ml"}
+{"time":"2026-01-11T14:18:57.09474345+08:00","level":"INFO","msg":"handler: started","stream_id":"uaree9ml"}
+{"time":"2026-01-11T14:18:57.106845349+08:00","level":"INFO","msg":"Starting system monitor"}
+{"time":"2026-01-11T14:23:21.899899289+08:00","level":"INFO","msg":"stream: closing","id":"uaree9ml"}
+{"time":"2026-01-11T14:23:21.900021465+08:00","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2026-01-11T14:23:21.900196467+08:00","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2026-01-11T14:23:21.900484347+08:00","level":"INFO","msg":"handler: closed","stream_id":"uaree9ml"}
+{"time":"2026-01-11T14:23:21.900522794+08:00","level":"INFO","msg":"writer: Close: closed","stream_id":"uaree9ml"}
+{"time":"2026-01-11T14:23:21.900531911+08:00","level":"INFO","msg":"sender: closed","stream_id":"uaree9ml"}
+{"time":"2026-01-11T14:23:21.901926901+08:00","level":"INFO","msg":"stream: closed","id":"uaree9ml"}

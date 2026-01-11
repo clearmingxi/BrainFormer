@@ -1,0 +1,6 @@
+{"time":"2025-09-15T14:23:01.721032749+08:00","level":"INFO","msg":"main: starting server","port-filename":"/tmp/tmp8ww8rjrz/port-14760.txt","pid":14760,"log-level":0,"disable-analytics":false,"shutdown-on-parent-exit":false,"enable-dcgm-profiling":false}
+{"time":"2025-09-15T14:23:01.7218032+08:00","level":"INFO","msg":"Will exit if parent process dies.","ppid":14760}
+{"time":"2025-09-15T14:23:01.721758809+08:00","level":"INFO","msg":"server is running","addr":{"IP":"127.0.0.1","Port":44857,"Zone":""}}
+{"time":"2025-09-15T14:23:01.933627654+08:00","level":"INFO","msg":"connection: ManageConnectionData: new connection created","id":"127.0.0.1:51044"}
+{"time":"2025-09-15T14:23:01.952254298+08:00","level":"INFO","msg":"handleInformInit: received","streamId":"ofuqgbk1","id":"127.0.0.1:51044"}
+{"time":"2025-09-15T14:23:02.741348856+08:00","level":"INFO","msg":"handleInformInit: stream started","streamId":"ofuqgbk1","id":"127.0.0.1:51044"}

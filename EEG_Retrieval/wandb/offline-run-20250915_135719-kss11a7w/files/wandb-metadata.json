@@ -1,0 +1,48 @@
+{
+  "os": "Linux-4.18.0-305.3.1.el8_4.x86_64-x86_64-with-glibc2.31",
+  "python": "CPython 3.10.18",
+  "startedAt": "2025-09-15T05:57:20.255806Z",
+  "args": [
+    "--encoder_type",
+    "EfficientEncoder",
+    "--target_subject",
+    "sub-03"
+  ],
+  "program": "/home/u202432805039/BrainFormer-main/EEG_Retrieval/EEG_retrieval.py",
+  "codePath": "BrainFormer-main/EEG_Retrieval/EEG_retrieval.py",
+  "git": {
+    "remote": "https://github.com/clearmingxi/BrainFormer-MEG",
+    "commit": "1edfd78ac69e6b119700550701df584a8d3fb1e2"
+  },
+  "root": "/home/u202432805039/BrainFormer-main/EEG_Retrieval",
+  "host": "n1",
+  "executable": "/home/u202432805039/.conda/envs/eeg_env/bin/python",
+  "codePathLocal": "EEG_retrieval.py",
+  "cpu_count": 56,
+  "cpu_count_logical": 28,
+  "gpu": "NVIDIA A30",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "52576092160",
+      "used": "3061219328"
+    }
+  },
+  "memory": {
+    "total": "107374182400"
+  },
+  "cpu": {
+    "count": 56,
+    "countLogical": 28
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA A30",
+      "memoryTotal": "25769803776",
+      "cudaCores": 3584,
+      "architecture": "Ampere",
+      "uuid": "GPU-ccd01ed7-3d46-66ca-fa29-593a92a0ac06"
+    }
+  ],
+  "cudaVersion": "12.0"
+}
